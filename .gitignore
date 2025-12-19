@@ -1,0 +1,54 @@
+# =========================
+# Java / Gradle
+# =========================
+*.class
+*.log
+*.jar
+*.war
+*.ear
+hs_err_pid*
+
+.gradle/
+build/
+out/
+
+# =========================
+# MCreator
+# =========================
+run/
+logs/
+MCreatorWorkspaces/
+*.mcreator
+workspace/
+
+# =========================
+# IDEs
+# =========================
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.project
+.classpath
+
+# =========================
+# OS
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Forge / Minecraft
+# =========================
+runClient/
+runServer/
+crash-reports/
+latest.log
+debug.log
+
+# =========================
+# Generated resources
+# =========================
+generated/
